@@ -18,7 +18,7 @@ Live site: <https://auzzybuilds.github.io/auzzy-portfolio/>
 
 - Hero: software engineer building backend systems, distributed systems, developer tools and data pipelines
 - Flagship systems: RaftKV, Mica, VecLite, FlagForge, LeakGuard, OpsPilot (live demo)
-- More software: Shortlink API, TaskDeck, PocketKV, Ai Chat Service (static demo), Jarvis, Omnqor Technologies
+- More software: Shortlink API, TaskDeck, PocketKV, Ai Chat Service (static demo), Jarvis, Omnqor Technologies, SkillGuard, Catalogd
 - Data & ML: Support Ops Pipeline (live report), Live Data Pipeline, Big Dataset Analysis, Data Warehouse, Realtime Analytics Dashboard, ML Data Pipeline, Data Quality Orchestration
 - Additional work: Crucible (live), rust-map (live preview), Low Poly FPS (private)
 - Toolkit: skills used in the projects
