@@ -28,7 +28,7 @@ Every metric comes from the linked repository README. The site and the profile R
 
 ## Checks
 
-CI (`.github/workflows/ci.yml`) checks that local assets exist, local links resolve, both pages match the expected project links, banned identity strings are absent, and every external link returns HTTP 200.
+CI (`.github/workflows/ci.yml`) checks that local assets exist, local links resolve, the page matches the expected project links, banned identity strings are absent, and every external link returns HTTP 200.
 
 ## Preview locally
 
