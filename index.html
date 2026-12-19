@@ -86,7 +86,7 @@
           <p class="section-kicker">01 — Flagship systems</p>
           <h2 id="systems-title">Systems built from the inside out</h2>
           <p class="section-intro">
-            Six systems with public code, automated tests, CI and reproducible measurements. Each
+            Nine systems with public code, automated tests, CI and reproducible measurements. Each
             runs locally with Docker or one command; OpsPilot has a read-only live demo.
           </p>
         </div>
@@ -95,6 +95,67 @@
           <article class="project-card project-card-featured">
             <div class="project-top">
               <span class="project-number">01</span>
+              <span class="project-tag">Video rendering · TypeScript + ffmpeg</span>
+            </div>
+            <h3>Reelforge</h3>
+            <p>
+              Code-first video rendering: typed scene definitions in TypeScript are painted frame by
+              frame in headless Chromium and piped to ffmpeg for H.264 MP4 output. Includes a job
+              queue with worker processes, retries, cancellation, live WebSocket progress, SQLite or
+              Postgres storage and a studio page.
+            </p>
+            <p class="project-result">241 tests (187 unit, 54 e2e) · 3.86 fps at 2 workers · 7 rendered stills · CI: typecheck, lint, build, test and demo</p>
+            <div class="project-links">
+              <a class="project-link project-link-primary" href="https://github.com/auzzybuilds/reelforge" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-featured">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-tag">Coding agent · Go · SQLite</span>
+            </div>
+            <h3>Trellis</h3>
+            <p>
+              Personal coding and assistant agent in Go: provider-neutral agent loop, TUI and run
+              mode, approval policy, a learning loop that drafts its own SKILL.md skills, SQLite
+              memory with FTS5 session search, Telegram, Discord and signed webhook gateways, cron
+              schedules, subagents, local/Docker/SSH backends, an MCP client and a loopback status
+              page.
+            </p>
+            <p class="project-result">362 tests under -race · 6/6 eval scenarios · CI: Go vet, race tests, Linux/macOS/Windows builds · MIT</p>
+            <div class="project-links">
+              <a class="project-link project-link-primary" href="https://github.com/auzzybuilds/trellis" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-featured">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <span class="project-tag">Coding agent workspace · Fastify + React · Tauri 2</span>
+            </div>
+            <h3>Berth</h3>
+            <p>
+              Local-first workspace for running a fleet of coding agents in parallel git worktrees:
+              Fastify server, keep/merge/drop, chat and raw terminal in one session, diff review
+              with line notes, commit and PR actions, Slack, Linear and GitHub bots with signed
+              webhooks, plugins and themes, a Tauri 2 desktop shell and a mobile PWA.
+            </p>
+            <p class="project-result">442 Vitest tests · 16 Playwright tests · CI: typecheck, lint, build, tests, Playwright and cargo check · MIT</p>
+            <div class="project-links">
+              <a class="project-link project-link-primary" href="https://github.com/auzzybuilds/berth" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-featured">
+            <div class="project-top">
+              <span class="project-number">04</span>
               <span class="project-tag">Distributed systems · Raft · Go</span>
             </div>
             <h3>RaftKV</h3>
@@ -112,7 +173,7 @@
 
           <article class="project-card project-card-featured">
             <div class="project-top">
-              <span class="project-number">02</span>
+              <span class="project-number">05</span>
               <span class="project-tag">Programming language · Bytecode VM · Go</span>
             </div>
             <h3>Mica</h3>
@@ -130,7 +191,7 @@
 
           <article class="project-card project-card-featured">
             <div class="project-top">
-              <span class="project-number">03</span>
+              <span class="project-number">06</span>
               <span class="project-tag">Vector search · HNSW · Go</span>
             </div>
             <h3>VecLite</h3>
@@ -150,7 +211,7 @@
 
           <article class="project-card project-card-featured">
             <div class="project-top">
-              <span class="project-number">04</span>
+              <span class="project-number">07</span>
               <span class="project-tag">Full-stack · Feature flags · Go</span>
             </div>
             <h3>FlagForge</h3>
@@ -168,7 +229,7 @@
 
           <article class="project-card project-card-featured">
             <div class="project-top">
-              <span class="project-number">05</span>
+              <span class="project-number">08</span>
               <span class="project-tag">Security tooling · CLI · Go</span>
             </div>
             <h3>LeakGuard</h3>
@@ -186,7 +247,7 @@
 
           <article class="project-card project-card-featured">
             <div class="project-top">
-              <span class="project-number">06</span>
+              <span class="project-number">09</span>
               <span class="project-tag">Support operations · Next.js + PostgreSQL</span>
             </div>
             <h3>OpsPilot</h3>
@@ -218,67 +279,6 @@
         </div>
 
         <div class="project-grid">
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-number">07</span>
-              <span class="project-tag">Video rendering · TypeScript + ffmpeg</span>
-            </div>
-            <h3>Reelforge</h3>
-            <p>
-              Code-first video rendering: typed scene definitions in TypeScript are painted frame by
-              frame in headless Chromium and piped to ffmpeg for H.264 MP4 output. Includes a job
-              queue with worker processes, retries, cancellation, live WebSocket progress, SQLite or
-              Postgres storage and a studio page.
-            </p>
-            <p class="project-result">241 tests (187 unit, 54 e2e) · 3.86 fps at 2 workers · 7 rendered stills · CI: typecheck, lint, build, test and demo</p>
-            <div class="project-links">
-              <a class="project-link" href="https://github.com/auzzybuilds/reelforge" target="_blank" rel="noreferrer">
-                GitHub <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-number">08</span>
-              <span class="project-tag">Coding agent · Go · SQLite</span>
-            </div>
-            <h3>Trellis</h3>
-            <p>
-              Personal coding and assistant agent in Go: provider-neutral agent loop, TUI and run
-              mode, approval policy, a learning loop that drafts its own SKILL.md skills, SQLite
-              memory with FTS5 session search, Telegram, Discord and signed webhook gateways, cron
-              schedules, subagents, local/Docker/SSH backends, an MCP client and a loopback status
-              page.
-            </p>
-            <p class="project-result">362 tests under -race · 6/6 eval scenarios · CI: Go vet, race tests, Linux/macOS/Windows builds · MIT</p>
-            <div class="project-links">
-              <a class="project-link" href="https://github.com/auzzybuilds/trellis" target="_blank" rel="noreferrer">
-                GitHub <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-number">09</span>
-              <span class="project-tag">Coding agent workspace · Fastify + React · Tauri 2</span>
-            </div>
-            <h3>Berth</h3>
-            <p>
-              Local-first workspace for running a fleet of coding agents in parallel git worktrees:
-              Fastify server, keep/merge/drop, chat and raw terminal in one session, diff review
-              with line notes, commit and PR actions, Slack, Linear and GitHub bots with signed
-              webhooks, plugins and themes, a Tauri 2 desktop shell and a mobile PWA.
-            </p>
-            <p class="project-result">442 Vitest tests · 16 Playwright tests · CI: typecheck, lint, build, tests, Playwright and cargo check · MIT</p>
-            <div class="project-links">
-              <a class="project-link" href="https://github.com/auzzybuilds/berth" target="_blank" rel="noreferrer">
-                GitHub <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </article>
-
           <article class="project-card">
             <div class="project-top">
               <span class="project-number">10</span>
