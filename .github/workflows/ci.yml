@@ -1,0 +1,94 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links-and-content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check site content and links
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import subprocess
+          import sys
+
+          html = Path("index.html").read_text(encoding="utf-8")
+          for asset in ("styles.css", "README.md"):
+              if not Path(asset).exists():
+                  print("Missing asset:", asset)
+                  sys.exit(1)
+
+          # Local anchors must exist on the page.
+          ids = set(re.findall(r'id="([^"]+)"', html))
+          for anchor in re.findall(r'href="#([^"]+)"', html):
+              if anchor not in ids:
+                  print(f"Anchor #{anchor} has no matching id")
+                  sys.exit(1)
+
+          # Links that must be present so the page matches the profile.
+          expected = [
+              "https://cruciblelearn.com",
+              "https://github.com/auzzybuilds",
+              "https://github.com/auzzybuilds/raftkv",
+              "https://github.com/auzzybuilds/mica",
+              "https://github.com/auzzybuilds/veclite",
+              "https://github.com/auzzybuilds/leakguard",
+              "https://github.com/auzzybuilds/flagforge",
+              "https://github.com/auzzybuilds/shortlink-api",
+              "https://github.com/auzzybuilds/team-taskboard",
+              "https://github.com/auzzybuilds/pocketkv",
+              "mailto:auzzybuilds@gmail.com",
+          ]
+          for link in expected:
+              if link not in html:
+                  print("Missing expected link:", link)
+                  sys.exit(1)
+
+          # No stale identity or internal tooling strings.
+          banned = re.compile(
+              "|".join([
+                  "aus" + "tin", "to" + "ole", "auzzy" + "370", "auzzy" + "270",
+                  "470-" + "331-3517", "long " + "beach", "resume" + r"\.pdf",
+                  "free" + "buff", "code" + "buff", "rob" + "lox",
+              ]),
+              re.IGNORECASE,
+          )
+          for path in ("index.html", "styles.css", "README.md"):
+              hit = banned.search(Path(path).read_text(encoding="utf-8"))
+              if hit:
+                  print(f"Banned text {hit.group(0)!r} in {path}")
+                  sys.exit(1)
+
+          # Every external link should resolve. Font preconnect origins are
+          # handshake hints, not pages, so skip those exact origins.
+          urls = sorted(set(re.findall(r'(?:href|src)="(https?://[^"]+)"', html)))
+          urls = [
+              url for url in urls
+              if url.rstrip("/") not in ("https://fonts.googleapis.com", "https://fonts.gstatic.com")
+          ]
+          failed = []
+          for url in urls:
+              result = subprocess.run(
+                  ["curl", "-sS", "-L", "-o", "/dev/null", "-w", "%{http_code}",
+                   "--max-time", "30", "--retry", "3", "--retry-delay", "2", url],
+                  capture_output=True, text=True,
+              )
+              code = result.stdout.strip()
+              print(code, url)
+              if code != "200":
+                  failed.append((url, code))
+          if failed:
+              print("Broken links:", failed)
+              sys.exit(1)
+          print(f"Page checks passed; {len(urls)} external links returned 200")
+          PY

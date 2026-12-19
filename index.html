@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Auzzy — Software engineer | Backend, distributed systems, developer tools</title>
+    <meta
+      name="description"
+      content="Auzzy is a software engineer building backend systems, distributed systems, developer tools and data pipelines in Go, Python and TypeScript."
+    />
+    <meta name="theme-color" content="#F4F1EC" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Auzzy, home">
+        <span class="wordmark-mark" aria-hidden="true">A</span>
+        <span>Auzzy</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#systems">Systems</a>
+        <a href="#software">Software</a>
+        <a href="#data">Data</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-external" href="https://github.com/auzzybuilds" target="_blank" rel="noreferrer">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Software engineer · Go, Python, TypeScript</p>
+          <h1 id="hero-title">
+            I build
+            <span class="nowrap">backend systems</span>
+            <em>&amp; developer tools.</em>
+          </h1>
+          <p class="hero-lede">
+            I'm Auzzy. I build distributed systems, programming languages, search engines, security
+            tools, APIs and data pipelines — with tests, benchmarks and clear limits.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#systems">See flagship systems</a>
+            <a class="button button-ghost" href="mailto:auzzybuilds@gmail.com">Email</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick profile">
+          <div class="hero-card-top">
+            <span class="monogram" aria-hidden="true">A</span>
+            <span class="status-pill">Go · Python · TypeScript</span>
+          </div>
+          <p class="hero-card-statement">
+            Public code, tests, CI and measured results. Every number in this portfolio comes
+            from the linked repository.
+          </p>
+          <dl class="hero-facts">
+            <div>
+              <dt>Focus</dt>
+              <dd>Backend, distributed systems, developer tools, data engineering</dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/auzzybuilds" target="_blank" rel="noreferrer">auzzybuilds ↗</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:auzzybuilds@gmail.com">auzzybuilds@gmail.com</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="section" id="systems" aria-labelledby="systems-title">
+        <div class="section-head">
+          <p class="section-kicker">01 — Flagship systems</p>
+          <h2 id="systems-title">Systems built from the inside out</h2>
+          <p class="section-intro">
+            Six systems with public code, automated tests, CI and reproducible measurements. Each
+            runs locally with Docker or one command; OpsPilot has a read-only live demo.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-card-featured">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <span class="project-tag">Distributed systems · Raft · Go</span>
+            </div>
+            <h3>RaftKV</h3>
+            <p>
+              Raft-replicated key-value store with leader election, log replication, snapshots,
+              linearizable reads, a three-node HTTP API and a <code>raftctl</code> client.
+            </p>
+            <p class="project-result">29 race-tested functions · 1,055.5 PUT/s at 16 workers · 419 ms failover</p>
+            <div class="project-links">
+              <a class="project-link project-link-primary" href="https://github.com/auzzybuilds/raftkv" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-featured">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-tag">Programming language · Bytecode VM · Go</span>
+            </div>
+            <h3>Mica</h3>
+            <p>
+              Scripting language built from scratch: lexer, parser, bytecode compiler, stack VM,
+              REPL and a sandboxed browser playground with step, time and output limits.
+            </p>
+            <p class="project-result">94 test functions · fib(25) in 80.9 ms · 2M-step playground limit</p>
+            <div class="project-links">
+              <a class="project-link project-link-primary" href="https://github.com/auzzybuilds/mica" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-featured">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <span class="project-tag">Vector search · HNSW · Go</span>
+            </div>
+            <h3>VecLite</h3>
+            <p>
+              Embeddable HNSW vector search engine with metadata filters, atomic snapshots, a REST
+              API and a benchmark tool that measures recall against exact brute force.
+            </p>
+            <p class="project-result">
+              10k × 64d · recall@10 0.9225 at efSearch 64 (2,730 QPS) · 0.9840 at efSearch 128 (1,681 QPS)
+            </p>
+            <div class="project-links">
+              <a class="project-link project-link-primary" href="https://github.com/auzzybuilds/veclite" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-featured">
+            <div class="project-top">
+              <span class="project-number">04</span>
+              <span class="project-tag">Full-stack · Feature flags · Go</span>
+            </div>
+            <h3>FlagForge</h3>
+            <p>
+              Feature-flag and audit service with admin, editor and viewer roles, hashed SDK keys,
+              deterministic percentage rollout, SSE live updates and an embedded dashboard.
+            </p>
+            <p class="project-result">45 test functions · 15,321 eval requests/s · p95 3.3 ms · 0 errors</p>
+            <div class="project-links">
+              <a class="project-link project-link-primary" href="https://github.com/auzzybuilds/flagforge" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-featured">
+            <div class="project-top">
+              <span class="project-number">05</span>
+              <span class="project-tag">Security tooling · CLI · Go</span>
+            </div>
+            <h3>LeakGuard</h3>
+            <p>
+              Secret scanner CLI with 11 detectors, Shannon entropy checks, git history scanning,
+              redacted findings, baselines, text/JSON/SARIF output and a composite GitHub Action.
+            </p>
+            <p class="project-result">44 test functions · 22.2 MB/s on a 10 MB corpus (400 files) · 0 findings on its own repo</p>
+            <div class="project-links">
+              <a class="project-link project-link-primary" href="https://github.com/auzzybuilds/leakguard" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-featured">
+            <div class="project-top">
+              <span class="project-number">06</span>
+              <span class="project-tag">Support operations · Next.js + PostgreSQL</span>
+            </div>
+            <h3>OpsPilot</h3>
+            <p>
+              Multi-tenant support desk with RBAC, webhook ticket ingestion, background triage,
+              SLA clocks and a KPI dashboard. Next.js, Prisma and a Postgres-backed job queue.
+            </p>
+            <p class="project-result">Live read-only demo · seed data · browser rules-based triage</p>
+            <div class="project-links">
+              <a class="project-link project-link-primary" href="https://github.com/auzzybuilds/opspilot" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+              <a class="project-link" href="https://auzzybuilds.github.io/opspilot/" target="_blank" rel="noreferrer">
+                Live demo <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="software" aria-labelledby="software-title">
+        <div class="section-head">
+          <p class="section-kicker">02 — More software</p>
+          <h2 id="software-title">APIs, full-stack apps and AI tools</h2>
+          <p class="section-intro">
+            Production-shaped services with authentication, persistence, tests, CI and Docker or
+            one-command setup.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">07</span>
+              <span class="project-tag">Backend API · FastAPI + PostgreSQL</span>
+            </div>
+            <h3>Shortlink API</h3>
+            <p>
+              REST API for expiring short links with Argon2id passwords, hashed bearer tokens,
+              per-IP and per-token rate limits, SQL migrations, cursor pagination and security headers.
+            </p>
+            <p class="project-result">41 tests · 292.3 redirect req/s at 40 concurrent users · 0 failures across 3,300 requests</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/shortlink-api" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">08</span>
+              <span class="project-tag">Full-stack · React + Express + SQLite</span>
+            </div>
+            <h3>TaskDeck</h3>
+            <p>
+              Team task board with a React 19 front end and Express + SQLite API: HttpOnly cookie
+              sessions with scrypt, strict validation, origin checks and cursor-paginated task filters.
+            </p>
+            <p class="project-result">42 tests (28 API, 14 UI) · 177 ms Vite build · Dockerfile + Compose</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/team-taskboard" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">09</span>
+              <span class="project-tag">Systems · Go key-value store</span>
+            </div>
+            <h3>PocketKV</h3>
+            <p>
+              Redis-style RESP2 key-value server in Go: 64-shard store, TTL expiry, append-only file
+              with fsync policies and rewrite, CRC32 snapshots and pipelined commands.
+            </p>
+            <p class="project-result">41 tests under -race · 936,506 pipelined GET/s · 74,827 SET/s with AOF everysec (pipeline 1)</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/pocketkv" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">10</span>
+              <span class="project-tag">AI service · FastAPI · SSE</span>
+            </div>
+            <h3>Ai Chat Service</h3>
+            <p>
+              FastAPI chat API with JSON replies, Server-Sent Events streaming, multi-turn history,
+              a web UI and a CLI client. Mock mode runs without an API key; set one to use a model.
+            </p>
+            <p class="project-result">16 tests · mock mode by default · Docker + Compose · CI: ruff, pytest, Docker build</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/Ai" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+              <a class="project-link" href="https://auzzybuilds.github.io/Ai/" target="_blank" rel="noreferrer">
+                Static demo <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">11</span>
+              <span class="project-tag">AI agents · Node.js + TypeScript</span>
+            </div>
+            <h3>Jarvis</h3>
+            <p>
+              Multi-agent orchestrator with REST and WebSocket APIs plus an Expo React Native
+              client. Runs end to end in mock mode with task tracking and approval controls.
+            </p>
+            <p class="project-result">CI: type-check, tests and backend build · mock-mode routing</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/Agent" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">12</span>
+              <span class="project-tag">Web · Next.js + TypeScript</span>
+            </div>
+            <h3>Omnqor Technologies</h3>
+            <p>
+              Company site with a Three.js neural-core hero, contact form, signed admin area and
+              Supabase migrations. Runs locally with a file-backed store.
+            </p>
+            <p class="project-result">15 Vitest tests · Next.js 16 · CI lint, type-check, test and build</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/omnqor-technologies" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="data" aria-labelledby="data-title">
+        <div class="section-head">
+          <p class="section-kicker">03 — Data &amp; ML</p>
+          <h2 id="data-title">Pipelines, warehouses and models</h2>
+          <p class="section-intro">
+            End-to-end data work with real datasets, data-quality gates, reproducible runs and
+            measured results.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">13</span>
+              <span class="project-tag">ETL · DuckDB · FastAPI</span>
+            </div>
+            <h3>Support Ops Pipeline</h3>
+            <p>
+              Python ETL that normalizes Zendesk, Freshdesk and Intercom ticket exports into a
+              DuckDB warehouse, with validation rules, an analytics API and a static report.
+            </p>
+            <p class="project-result">12 tests · 3 source mappings · DuckDB warehouse · static report</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/support-ops-pipeline" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+              <a class="project-link" href="https://auzzybuilds.github.io/support-ops-pipeline/" target="_blank" rel="noreferrer">
+                Live report <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">14</span>
+              <span class="project-tag">Streaming · PostgreSQL · FastAPI</span>
+            </div>
+            <h3>Live Data Pipeline</h3>
+            <p>
+              Polls Open-Meteo for eight cities, streams observations through an at-least-once queue
+              into PostgreSQL and serves a live FastAPI dashboard.
+            </p>
+            <p class="project-result">536 observations · 8 cities · 0 pending · 31.36 ms median latency · 47 tests</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/live-data-pipeline" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">15</span>
+              <span class="project-tag">Big data · PySpark</span>
+            </div>
+            <h3>Big Dataset Analysis</h3>
+            <p>
+              PySpark batch pipeline over three months of NYC yellow taxi Parquet data: cleaning,
+              date-partitioned storage, six SQL analyses and an offline HTML report.
+            </p>
+            <p class="project-result">9.55M raw rows → 8.46M clean · 91 date partitions · 6 analyses · 17 tests</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/big-dataset-analysis" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">16</span>
+              <span class="project-tag">Warehouse · dbt · DuckDB</span>
+            </div>
+            <h3>Data Warehouse</h3>
+            <p>
+              DuckDB + dbt ELT warehouse over NYC 311 service requests: staging, an incremental fact
+              table, three tested marts, lineage and an offline dashboard.
+            </p>
+            <p class="project-result">27,502 unique requests · 3 marts · 32/32 dbt checks · 10 tests</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/data-warehouse" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">17</span>
+              <span class="project-tag">Real-time · Redis Streams</span>
+            </div>
+            <h3>Realtime Analytics Dashboard</h3>
+            <p>
+              Simulated clickstream events flow through Redis Streams into an aggregator and a
+              FastAPI dashboard with live charts, top pages, error rate and latency. The generator
+              injects failure bursts so the error view has real data.
+            </p>
+            <p class="project-result">7,500 events in 5 minutes · 25.00/s · 0 pending · 14 tests</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/realtime-analytics-dashboard" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">18</span>
+              <span class="project-tag">Machine learning · scikit-learn</span>
+            </div>
+            <h3>ML Data Pipeline</h3>
+            <p>
+              End-to-end income prediction on UCI Adult: verified download, feature pipeline,
+              validation model selection, held-out test evaluation and a FastAPI prediction service.
+            </p>
+            <p class="project-result">Test ROC AUC 0.9268 · F1 0.7041 · accuracy 0.8710 · 17 tests</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/ml-data-pipeline" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">19</span>
+              <span class="project-tag">Orchestration · Prefect</span>
+            </div>
+            <h3>Data Quality Orchestration</h3>
+            <p>
+              Prefect ETL on NYC TLC taxi data with data-quality gates, download retries, failure
+              alerts and tests. A failed gate stops the run with exit code 1.
+            </p>
+            <p class="project-result">2.96M raw rows → 2.93M clean · 10/10 raw + 6/6 processed checks · 14 tests</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/data-quality-orchestration" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="additional" aria-labelledby="additional-title">
+        <div class="section-head">
+          <p class="section-kicker">04 — Additional work</p>
+          <h2 id="additional-title">Product, game and 3D work</h2>
+        </div>
+
+        <div class="project-grid project-grid-three">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">20</span>
+              <span class="project-tag">Product · Full-stack</span>
+            </div>
+            <h3>Crucible</h3>
+            <p>
+              A learning platform for building real skills. Live on the web at
+              <span class="nowrap">cruciblelearn.com</span>.
+            </p>
+            <div class="project-links">
+              <a class="project-link project-link-primary" href="https://cruciblelearn.com" target="_blank" rel="noreferrer">
+                Visit live site <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">21</span>
+              <span class="project-tag">3D preview · Three.js</span>
+            </div>
+            <h3>rust-map</h3>
+            <p>
+              Interactive Three.js preview of a rust-tone rocky valley map with a custom sky
+              shader, shadows, orbit controls and five camera views.
+            </p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/auzzybuilds/rust-map" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+              <a class="project-link" href="https://auzzybuilds.github.io/rust-map/" target="_blank" rel="noreferrer">
+                Live preview <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">22</span>
+              <span class="project-tag">Game development</span>
+            </div>
+            <h3>Low Poly FPS</h3>
+            <p>
+              Real-time multiplayer first-person shooter built solo, with seven game modes, twelve
+              maps, a weapons system, mobile controls and cloud telemetry.
+            </p>
+            <div class="project-links">
+              <span class="project-note">Private repository</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-split" aria-labelledby="toolkit-title">
+        <div>
+          <p class="section-kicker">05 — Toolkit</p>
+          <h2 id="toolkit-title">What I work with</h2>
+        </div>
+        <ul class="skill-list" aria-label="Skills">
+          <li>Go</li>
+          <li>Python</li>
+          <li>TypeScript</li>
+          <li>JavaScript</li>
+          <li>SQL</li>
+          <li>Raft</li>
+          <li>HNSW</li>
+          <li>Bytecode VM</li>
+          <li>REST APIs</li>
+          <li>Server-Sent Events</li>
+          <li>WebSockets</li>
+          <li>FastAPI</li>
+          <li>PostgreSQL</li>
+          <li>SQLite</li>
+          <li>Redis</li>
+          <li>DuckDB</li>
+          <li>dbt</li>
+          <li>PySpark</li>
+          <li>Prefect</li>
+          <li>scikit-learn</li>
+          <li>pandas</li>
+          <li>React</li>
+          <li>Next.js</li>
+          <li>Tailwind CSS</li>
+          <li>Three.js</li>
+          <li>Docker</li>
+          <li>GitHub Actions</li>
+        </ul>
+      </section>
+
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <p class="section-kicker">06 — Contact</p>
+        <h2 id="contact-title">Let's build something.</h2>
+        <p class="contact-lede">
+          For questions about a project or the code, send an email or find me on GitHub.
+        </p>
+        <div class="contact-links">
+          <a class="contact-link contact-link-primary" href="mailto:auzzybuilds@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">auzzybuilds@gmail.com</span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-link" href="https://github.com/auzzybuilds" target="_blank" rel="noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">auzzybuilds</span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Auzzy</p>
+      <p>Built with plain HTML and CSS.</p>
+    </footer>
+  </body>
+</html>
