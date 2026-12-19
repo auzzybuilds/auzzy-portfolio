@@ -47,6 +47,8 @@ jobs:
               "https://github.com/auzzybuilds/shortlink-api",
               "https://github.com/auzzybuilds/team-taskboard",
               "https://github.com/auzzybuilds/pocketkv",
+              "https://github.com/auzzybuilds/skillguard",
+              "https://github.com/auzzybuilds/catalogd",
               "mailto:auzzybuilds@gmail.com",
           ]
           for link in expected:
