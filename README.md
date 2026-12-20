@@ -1,10 +1,10 @@
 # Auzzy — Portfolio
 
-[![CI](https://github.com/auzzybuilds/auzzy-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/auzzybuilds/auzzy-portfolio/actions/workflows/ci.yml)
+[![CI](https://github.com/verkstaddev/auzzy-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/verkstaddev/auzzy-portfolio/actions/workflows/ci.yml)
 
 Personal portfolio for Auzzy, built with plain HTML and CSS. No build step and no JavaScript.
 
-Live site: <https://auzzybuilds.github.io/auzzy-portfolio/>
+Live site: <https://verkstaddev.github.io/auzzy-portfolio/>
 
 ## Brand
 
@@ -22,7 +22,7 @@ Live site: <https://auzzybuilds.github.io/auzzy-portfolio/>
 - Data & ML: Support Ops Pipeline (live report), Live Data Pipeline, Big Dataset Analysis, Data Warehouse, Realtime Analytics Dashboard, ML Data Pipeline, Data Quality Orchestration
 - Additional work: Crucible (live), rust-map (live preview), Low Poly FPS (private)
 - Toolkit: skills used in the projects
-- Contact: `auzzybuilds@gmail.com` and `github.com/auzzybuilds`
+- Contact: `auzzybuilds@gmail.com` and `github.com/verkstaddev`
 
 Every metric comes from the linked repository README. The site and the profile README list the same projects.
 
